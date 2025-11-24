@@ -1,0 +1,265 @@
+/* CheckoutPage styles - McDonald's inspired design */
+/* Checkout form and order summary */
+
+.checkout-page-container {
+  min-height: calc(100vh - 200px);
+  background-color: #F5F5F5;
+  padding: 2rem 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.checkout-page-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 2rem;
+}
+
+.checkout-page-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+/* Form Section */
+.checkout-page-form-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-page-form-card {
+  background-color: #FFFFFF;
+  border-radius: 0.5rem;
+  padding: 2rem;
+}
+
+.checkout-page-form-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 1.5rem;
+}
+
+.checkout-page-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-page-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.checkout-page-label {
+  display: block;
+  color: #000000;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.checkout-page-input,
+.checkout-page-textarea,
+.checkout-page-select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #E5E5E5;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.checkout-page-input:focus,
+.checkout-page-textarea:focus,
+.checkout-page-select:focus {
+  outline: none;
+  border-color: #DC143C;
+  box-shadow: 0 0 0 3px rgba(220, 20, 60, 0.1);
+}
+
+.checkout-page-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.checkout-page-submit-button {
+  width: 100%;
+  background-color: #DC143C;
+  color: #FFFFFF;
+  border: none;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.checkout-page-submit-button:hover {
+  background-color: #C1122F;
+}
+
+/* Summary Section */
+.checkout-page-summary-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-page-summary-card {
+  background-color: #FFFFFF;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  position: sticky;
+  top: 100px;
+}
+
+.checkout-page-summary-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 1.5rem;
+}
+
+.checkout-page-summary-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.checkout-page-summary-item {
+  display: flex;
+  justify-content: space-between;
+  color: #333333;
+  font-size: 0.875rem;
+}
+
+.checkout-page-summary-item-price {
+  font-weight: 600;
+}
+
+.checkout-page-summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.5rem;
+  border-top: 2px solid #F5F5F5;
+}
+
+.checkout-page-summary-total-label {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #000000;
+}
+
+.checkout-page-summary-total-amount {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #DC143C;
+}
+
+/* Success State */
+.checkout-page-success {
+  max-width: 600px;
+  margin: 4rem auto;
+  text-align: center;
+  padding: 3rem 2rem;
+  background-color: #FFFFFF;
+  border-radius: 0.5rem;
+}
+
+.checkout-page-success-icon {
+  width: 80px;
+  height: 80px;
+  background-color: #D4EDDA;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  font-size: 3rem;
+  color: #28A745;
+}
+
+.checkout-page-success-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 1rem;
+}
+
+.checkout-page-success-text {
+  color: #666666;
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
+.checkout-page-success-total {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 1.5rem 0;
+}
+
+.checkout-page-success-total-amount {
+  color: #DC143C;
+}
+
+.checkout-page-continue-button {
+  background-color: #DC143C;
+  color: #FFFFFF;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 1rem;
+}
+
+.checkout-page-continue-button:hover {
+  background-color: #C1122F;
+}
+
+/* Empty State */
+.checkout-page-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: #FFFFFF;
+  border-radius: 0.5rem;
+}
+
+.checkout-page-empty-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 1.5rem;
+}
+
+.checkout-page-empty-button {
+  background-color: #DC143C;
+  color: #FFFFFF;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.checkout-page-empty-button:hover {
+  background-color: #C1122F;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .checkout-page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-page-summary-card {
+    position: static;
+  }
+}
+

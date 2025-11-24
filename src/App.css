@@ -1,0 +1,12 @@
+/* App.css - Main application styles */
+/* McDonald's inspired design - clean and modern */
+
+* {
+  box-sizing: border-box;
+}
+
+.app-main-content {
+  background-color: #F5F5F5;
+}
+
+

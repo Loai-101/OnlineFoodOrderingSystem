@@ -1,0 +1,216 @@
+/* MenuPage styles - McDonald's inspired design */
+/* Layout with sidebar categories and product grid */
+
+.menu-page-container {
+  min-height: calc(100vh - 200px);
+  background-color: #F5F5F5;
+  padding: 2rem 0;
+}
+
+.menu-page-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 2rem;
+}
+
+/* Sidebar Styles */
+.menu-page-sidebar {
+  background-color: #FFFFFF;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.menu-page-sidebar-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #F5F5F5;
+}
+
+.menu-page-category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-page-category-list li {
+  margin-bottom: 0.5rem;
+}
+
+.menu-page-category-button {
+  width: 100%;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  background-color: transparent;
+  border: none;
+  color: #333333;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.menu-page-category-button:hover {
+  background-color: #F5F5F5;
+}
+
+.menu-page-category-active {
+  background-color: #DC143C;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.menu-page-category-active:hover {
+  background-color: #C1122F;
+}
+
+/* Main Content Styles */
+.menu-page-main {
+  background-color: #FFFFFF;
+  border-radius: 0.5rem;
+  padding: 2rem;
+}
+
+.menu-page-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #F5F5F5;
+}
+
+.menu-page-restaurant-name {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 0.5rem;
+}
+
+.menu-page-restaurant-description {
+  font-size: 1rem;
+  color: #666666;
+}
+
+.menu-page-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Product Card Styles */
+.menu-page-item-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E5E5;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+
+.menu-page-item-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.menu-page-item-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.menu-page-item-content {
+  padding: 1.5rem;
+}
+
+.menu-page-item-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 0.5rem;
+}
+
+.menu-page-item-description {
+  font-size: 0.875rem;
+  color: #666666;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.menu-page-item-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menu-page-item-price {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000000;
+}
+
+.menu-page-order-button {
+  background-color: #DC143C;
+  color: #FFFFFF;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.menu-page-order-button:hover {
+  background-color: #C1122F;
+}
+
+/* Error State */
+.menu-page-error {
+  max-width: 600px;
+  margin: 4rem auto;
+  text-align: center;
+  padding: 2rem;
+  background-color: #FFFFFF;
+  border-radius: 0.5rem;
+}
+
+.menu-page-error-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 1.5rem;
+}
+
+.menu-page-error-button {
+  background-color: #DC143C;
+  color: #FFFFFF;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.menu-page-error-button:hover {
+  background-color: #C1122F;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .menu-page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-page-sidebar {
+    position: static;
+  }
+
+  .menu-page-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

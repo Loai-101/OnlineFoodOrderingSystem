@@ -1,0 +1,112 @@
+/* Navbar styles - McDonald's inspired design */
+/* Red header background matching McDonald's branding */
+
+.navbar-container {
+  background-color: #DC143C;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.navbar-logo:hover {
+  opacity: 0.9;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar-link {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s;
+  cursor: pointer;
+}
+
+.navbar-link:hover {
+  opacity: 0.8;
+}
+
+.navbar-dropdown {
+  position: relative;
+}
+
+.navbar-account-menu {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-user-name {
+  color: #FFFFFF;
+  font-weight: 500;
+}
+
+.navbar-logout-button {
+  background-color: transparent;
+  border: none;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  padding: 0;
+  font-size: inherit;
+  font-family: inherit;
+}
+
+.navbar-logout-button:hover {
+  opacity: 0.8;
+}
+
+.navbar-cart-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #FFC72C;
+  color: #000000;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.navbar-cart-button:hover {
+  background-color: #FFB81C;
+}
+
+.navbar-cart-badge {
+  background-color: #DC143C;
+  color: #FFFFFF;
+  border-radius: 9999px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+

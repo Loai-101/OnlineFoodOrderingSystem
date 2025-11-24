@@ -1,0 +1,126 @@
+/* LoginPage styles - McDonald's inspired design */
+/* Login form with clean, modern styling */
+
+.login-page-container {
+  min-height: calc(100vh - 200px);
+  background-color: #F5F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.login-page-card {
+  background-color: #FFFFFF;
+  border-radius: 0.5rem;
+  padding: 3rem;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-page-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.login-page-subtitle {
+  font-size: 1rem;
+  color: #666666;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.login-page-error {
+  background-color: #FEE;
+  color: #DC143C;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  border: 1px solid #DC143C;
+}
+
+.login-page-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-page-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.login-page-label {
+  display: block;
+  color: #000000;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.login-page-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #E5E5E5;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-page-input:focus {
+  outline: none;
+  border-color: #DC143C;
+  box-shadow: 0 0 0 3px rgba(220, 20, 60, 0.1);
+}
+
+.login-page-submit-button {
+  width: 100%;
+  background-color: #DC143C;
+  color: #FFFFFF;
+  border: none;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 0.5rem;
+}
+
+.login-page-submit-button:hover {
+  background-color: #C1122F;
+}
+
+.login-page-footer {
+  text-align: center;
+  margin-top: 2rem;
+  color: #666666;
+  font-size: 0.875rem;
+}
+
+.login-page-link {
+  color: #DC143C;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.login-page-link:hover {
+  color: #C1122F;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .login-page-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .login-page-title {
+    font-size: 1.75rem;
+  }
+}
+
